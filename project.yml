@@ -1,0 +1,27 @@
+name: DeenAndDunya
+options:
+  bundleIdPrefix: com.deenanddunya
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    DEVELOPMENT_TEAM: ""
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  DeenAndDunya:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/DeenAndDunya
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.deenanddunya.app
+        PRODUCT_NAME: DeenAndDunya
+        INFOPLIST_KEY_CFBundleDisplayName: دين ودنيا
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: نستخدم موقعك لحساب مواقيت الصلاة في مدينتك.
+        INFOPLIST_KEY_UIUserInterfaceStyle: Automatic
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+        CODE_SIGN_STYLE: Automatic
